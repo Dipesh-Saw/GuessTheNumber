@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess the Number Game</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/x-icon" href="img/favicon.png">
+</head>
+
+<body>
+    <div class="container">
+        <div class="game-card">
+            <div class="header">
+                <h1>🎯 Guess the Number</h1>
+            </div>
+
+            <div class="game-content">
+                <!-- Feedback Section -->
+                <div class="feedback-section">
+                    <div id="message" class="message"></div>
+                    <div id="hint" class="hint"></div>
+                </div>
+
+                <!-- Difficulty Section -->
+                <div class="difficulty-section">
+                    <h3>Select Difficulty:</h3>
+                    <div class="difficulty-buttons">
+                        <button class="difficulty-btn active" data-difficulty="easy">
+                            Easy<br><small>1-50</small>
+                        </button>
+                        <button class="difficulty-btn" data-difficulty="medium">
+                            Medium<br><small>1-100</small>
+                        </button>
+                        <button class="difficulty-btn" data-difficulty="hard">
+                            Hard<br><small>1-500</small>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Game Stats -->
+                <div class="stats">
+                    <div class="stat-box">
+                        <span class="stat-label">Attempts</span>
+                        <span id="attempts" class="stat-value">0</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-label">Range</span>
+                        <span id="range" class="stat-value">1 - 100</span>
+                    </div>
+                </div>
+
+                <!-- Input Section -->
+                <div class="input-section">
+                    <input type="number" id="guessInput" class="guess-input" placeholder="Enter your guess..." min="1"
+                        max="100" autofocus>
+                    <button id="guessBtn" class="guess-btn">Guess</button>
+                </div>
+
+                <!-- Previous Guesses -->
+                <div class="previous-guesses">
+                    <h3>Your Guesses:</h3>
+                    <div id="guessesList" class="guesses-list"></div>
+                </div>
+
+                <!-- Game Over Section (Hidden by default) -->
+                <div id="gameOverSection" class="game-over-section hidden">
+                    <div class="game-over-content">
+                        <div id="gameOverMessage" class="game-over-message"></div>
+                        <button id="playAgainBtn" class="play-again-btn">Play Again</button>
+                    </div>
+                </div>
+            </div>
+
+            <footer class="footer">
+                <p>Created with ❤️ by Dipesh | Challenge yourself to find the number!</p>
+            </footer>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
